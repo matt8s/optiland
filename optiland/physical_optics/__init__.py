@@ -11,11 +11,13 @@ from .diagnostics import (
 from .field import ScalarField, gaussian_field
 from .gaussian_beam import GaussianBeam
 from .propagation import angular_spectrum
+from .train import ScalarOpticalTrain
 
 __all__ = [
     "BoundaryDiagnostic",
     "GaussianBeam",
     "ScalarField",
+    "ScalarOpticalTrain",
     "WraparoundDiagnostic",
     "angular_spectrum",
     "boundary_diagnostic",
